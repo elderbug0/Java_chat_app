@@ -1,0 +1,20 @@
+# Maven
+/target/
+
+# Local config
+src/main/resources/application-local.yml
+.env
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
